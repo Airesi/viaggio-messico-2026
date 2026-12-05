@@ -2182,8 +2182,8 @@ const tripData = {
                     "type": "warning"
                 },
                 {
-                    "name": "Tour Muyil / Sian Ka’an · 14 gen · 2 operatori da contattare",
-                    "status": "Da richiedere preventivo con pickup ad Akumal",
+                    "name": "Ancient Canal Midday · 14 gen · 10:00–18:00 · da Akumal",
+                    "status": "Da prenotare · confermare pickup a El Ultimo Maya, Akumal Pueblo",
                     "type": "warning"
                 },
                 {
@@ -2398,20 +2398,25 @@ const tripData = {
                 {
                     "id": "5-jan14",
                     "dayName": "Giorno 25 (14 Gen)",
-                    "title": "Muyil e flottazione nei canali di Sian Ka’an",
+                    "title": "Ancient Canal · Sian Ka’an · 10:00–18:00",
                     "location": "Akumal → Muyil / Sian Ka’an → Akumal",
-                    "shortDesc": "Barca e flottazione: contattare la cooperativa maya e confrontare una soluzione più economica.",
-                    "fullDesc": "<p><strong>14 gennaio: Muyil e Sian Ka’an.</strong> Escursione <strong>NON prenotata</strong>: sito maya, barca nelle lagune e flottazione nei canali storici, se tutti inclusi nella formula scelta. Chiedere un transfer fino a <strong>El Ultimo Maya ad Akumal Pueblo</strong>. Costi indicativi e contatti nel riquadro <strong>«Tour da contattare»</strong>. Il 15 resta libero per mare e riposo.</p>",
+                    "shortDesc": "14 gennaio · 10:00–18:00 · Ancient Canal Midday con partenza da Akumal. Da prenotare.",
+                    "fullDesc": "<p><strong>14 gennaio 2027 · 10:00–18:00 · Ancient Canal (Midday)</strong> con <strong>Community Tours Sian Ka’an</strong>, partenza e rientro ad <strong>Akumal</strong>. Barca sulle lagune fino a Boca Paila, flottazione nel canale antico, guida locale e pranzo tradizionale.</p><p><strong>DA PRENOTARE — nessun pagamento effettuato.</strong> Usare il link di acquisto e selezionare il <strong>14 gennaio, opzione delle 10:00</strong>. Confermare il punto e l’orario esatti del pickup presso <strong>El Ultimo Maya, Akumal Pueblo</strong>; fascia indicativa del tour 10:00–18:00. Il 15 resta libero per mare e riposo.</p>",
                     "links": [
-                        {
-                            "text": "🏛️ Muyil · informazioni INAH",
-                            "url": "https://lugares.inah.gob.mx/es/node/4440"
-                        }
-                    ],
+    {
+        "text": "🎟️ Acquista Ancient Canal · seleziona 14 gennaio, ore 10:00",
+        "url": "https://fareharbor.com/embeds/book/siankaantours/items/?flow=1403928&full-items=yes&back=https://siankaantours.com.mx/experiences/ancient-canal-tour-sian-kaan/&g4=yes"
+    },
+    {
+        "text": "🌿 Programma Ancient Canal · cooperativa",
+        "url": "https://siankaantours.com.mx/experiences/ancient-canal-tour-sian-kaan/"
+    }
+],
                     "operationalNotes": [
-                        "Tour Muyil/Sian Ka'an NON prenotato: verificare prelievo ad Akumal Pueblo, luogo d'imbarco, barca e flottazione comprese.",
-                        "Verificare eventuali quote parco separate: l'ingresso alla zona archeologica e la navigazione sono servizi distinti."
-                    ],
+    "DA PRENOTARE: Ancient Canal Midday, 14 gennaio 2027, ore 10:00–18:00, partenza da Akumal.",
+    "Confermare pickup e rientro presso El Ultimo Maya ad Akumal Pueblo e orario preciso di raccolta.",
+    "Tassa federale riserva extra: verificare importo aggiornato e prezzo finale 2027. Le rovine principali di Muyil non risultano incluse nel programma Ancient Canal."
+],
                     "images": [
                         "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sitio_arqueol%C3%B3gico_de_Muyil.JPG"
                     ],
@@ -2583,48 +2588,40 @@ const tripData = {
                     "questions": "Per 2 adulti il 13/01/2027: pickup e ritorno esattamente a El Ultimo Maya, Avenida Gonzalo Guerrero Manzana 6 Lote 3, Akumal Pueblo, prezzo finale con biglietti e tutte le imposte per stranieri, orari reali, durata della visita guidata, sosta cenote/Valladolid e eventuali soste commerciali."
                 },
                 {
-                    "date": "14 gennaio 2027",
-                    "destination": "Muyil / Sian Ka’an",
-                    "kind": "Canali maya e flottazione · transfer da Akumal",
-                    "intro": "Punto centrale: tour che includa DAVVERO il giro in barca nei canali e la flottazione, con prelievo ad Akumal. Verificare se include la visita al sito archeologico Muyil.",
-                    "providers": [
-                        {
-                            "name": "Community Tours Sian Ka’an · Ancient Canal",
-                            "price": "Midday pubblicizzato a 3.380 MXN per adulto (6.760 MXN in due) con transfer Akumal incluso; tassa federale riserva extra circa 225 MXN/persona, oltre a eventuali commissioni.",
-                            "pickup": "Il tour Midday delle 10:00 include il transfer A/R da Akumal e Aventuras Akumal; per l'Early 06:00 è previsto un supplemento di 320 MXN/persona. Chiedere se il prelievo raggiunge El Ultimo Maya ad Akumal Pueblo, non solo la costa di Akumal.",
-                            "includes": "Cooperativa maya locale, barca sulle lagune, flottazione nel canale antico, guida e pranzo tradizionale.",
-                            "caution": "Verificare visita alle rovine di Muyil inclusa o meno, tassa federale aggiornata, eventuali commissioni e prezzo 2027. Il tour Midday occupa buona parte della giornata.",
-                            "contacts": [
-                                {
-                                    "label": "Tour della cooperativa",
-                                    "url": "https://siankaantours.com.mx/experiences/ancient-canal-tour-sian-kaan/"
-                                },
-                                {
-                                    "label": "WhatsApp +52 984 114 0750",
-                                    "url": "https://wa.me/529841140750"
-                                },
-                                {
-                                    "label": "Email prenotazioni",
-                                    "url": "mailto:reservacionesctsk@siankaantours.com.mx"
-                                }
-                            ]
-                        },
-                        {
-                            "name": "Paseo Tours · Muyil Canals",
-                            "price": "100 € per adulto pubblicizzati (200 € per due) per un tour di mezza giornata; prezzo e supplementi per Akumal da confermare.",
-                            "pickup": "Il sito elenca hotel a Playa del Carmen, Tulum e Puerto Morelos, NON Akumal: chiedere preventivo di pickup diretto o punto d'incontro alternativo prima di scegliere.",
-                            "includes": "Tour canali di Muyil con barca/flottazione secondo il programma del fornitore, guida e rientro tipicamente nel primo pomeriggio.",
-                            "caution": "Non considerare incluso il trasporto da Akumal: eventuale taxi può annullare il vantaggio economico. Chiedere se il sito archeologico e le tasse siano inclusi.",
-                            "contacts": [
-                                {
-                                    "label": "Tour e modulo contatti",
-                                    "url": "https://www.paseotours.com/en/tour-muyil-canals/"
-                                }
-                            ]
-                        }
-                    ],
-                    "questions": "Per 2 adulti il 14/01/2027: pickup e rientro a El Ultimo Maya, Avenida Gonzalo Guerrero Manzana 6 Lote 3, Akumal Pueblo, prezzo totale per due CON trasporto, ingressi INAH/CONANP, barca, giubbotti e flottazione; confermare se sono comprese le rovine di Muyil, durata e politiche per maltempo."
+                    
+    "date": "14 gennaio 2027",
+    "destination": "Ancient Canal · Sian Ka’an",
+    "kind": "14 gennaio · 10:00–18:00 · partenza da Akumal · da prenotare",
+    "intro": "Scelto Ancient Canal Midday con Community Tours Sian Ka’an. Ancora da prenotare; selezionare il 14 gennaio 2027 alle 10:00 nel calendario.",
+    "providers": [
+        {
+            "name": "Community Tours Sian Ka’an · Ancient Canal",
+            "price": "Midday pubblicizzato a 3.380 MXN per adulto (6.760 MXN in due) con transfer Akumal incluso; tassa federale riserva extra circa 225 MXN/persona, oltre a eventuali commissioni.",
+            "pickup": "Il tour Midday delle 10:00 include il transfer A/R da Akumal e Aventuras Akumal; per l'Early 06:00 è previsto un supplemento di 320 MXN/persona. Chiedere se il prelievo raggiunge El Ultimo Maya ad Akumal Pueblo, non solo la costa di Akumal.",
+            "includes": "Cooperativa maya locale, barca sulle lagune, flottazione nel canale antico, guida e pranzo tradizionale.",
+            "caution": "Verificare visita alle rovine di Muyil inclusa o meno, tassa federale aggiornata, eventuali commissioni e prezzo 2027. Il tour Midday occupa buona parte della giornata.",
+            "contacts": [
+                {
+                    "label": "Acquista Ancient Canal · 14 gennaio ore 10:00",
+                    "url": "https://fareharbor.com/embeds/book/siankaantours/items/?flow=1403928&full-items=yes&back=https://siankaantours.com.mx/experiences/ancient-canal-tour-sian-kaan/&g4=yes"
+                },
+                {
+                    "label": "Tour della cooperativa",
+                    "url": "https://siankaantours.com.mx/experiences/ancient-canal-tour-sian-kaan/"
+                },
+                {
+                    "label": "WhatsApp +52 984 114 0750",
+                    "url": "https://wa.me/529841140750"
+                },
+                {
+                    "label": "Email prenotazioni",
+                    "url": "mailto:reservacionesctsk@siankaantours.com.mx"
                 }
+            ]
+        }
+    ],
+    "questions": "Confermare per 2 adulti il 14/01/2027 Ancient Canal Midday 10:00–18:00, pickup e rientro a El Ultimo Maya, Akumal Pueblo, orario preciso e prezzo finale con tassa CONANP e commissioni."
+}
             ],
             "overview": {
                 "intro": "Cozumel e Akumal dal 10 al 16 gennaio per mare, archeologia e natura; rientro a Milano il 17.",
@@ -2646,7 +2643,7 @@ const tripData = {
                     {
                         "icon": "🌿",
                         "title": "Muyil e Sian Ka’an",
-                        "detail": "14 gen · lagune e flottazione nei canali.",
+                        "detail": "14 gen · 10:00–18:00 · Ancient Canal Midday da Akumal.",
                         "state": "Da prenotare",
                         "dayId": "5-jan14"
                     },
