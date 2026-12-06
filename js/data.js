@@ -123,7 +123,7 @@ const tripData = {
                 "assicurazione di viaggio (già compresa nei voli)"
             ],
             "confirmedFlightsEuro": 2147.36,
-            "note": "Budget complessivo per 2 persone, tetto €10.000 inclusi tutti i costi. Voli €2.147,36 TOTALI per due (importo confermato, assicurazione di viaggio inclusa; pagamento non verificato); hotel prenotati €1.845 (pagamenti da verificare); trekking Sierra Norte già pagato 12.917,70 MXN. Bus acquistati: Taxqueña → Oaxaca del 23–24 dicembre (103 € totali), Oaxaca → Pochutla del 30 dicembre 09:15–13:00 (52 € totali), Pochutla → Oaxaca del 3 gennaio 14:10 (1.030 MXN pagati per 2) e Oaxaca → Villahermosa del 3 gennaio 21:30 (3.002 MXN pagati per 2). Ultimi due pagati il 13/11/2026 via PayPal, totale 4.032 MXN. I precedenti 155 € sono contabilizzati separatamente; evitare doppi conteggi nel budget. Taxi Pochutla → San Agustinillo: Posada Paloma conferma che si trova un taxi de sitio fuori dalla terminal; nessuna prenotazione necessaria, tariffa da concordare. Spese rimanenti stimate: escursioni, altri trasporti, pasti, attrezzatura, souvenir, valigia extra, imprevisti. L'assicurazione inclusa nei voli non va conteggiata una seconda volta; verificare le coperture per le attività programmate. Ancient Canal / Muyil prenotato e pagato: 7.165 MXN totali per due, 13 gennaio 2027 ore 10:00, ritiro ad Akumal Hotel. Contabilizzato separatamente; sottratto dalla stima delle escursioni per evitare doppi conteggi. Conversione euro indicativa al cambio di budget già impostato. Chichén Itzá con Xaman-Ha Connections prenotato il 14 gennaio con pickup in hotel: 332 € totali, acconto 166 € pagato e saldo 166 €. Il costo sostituisce una parte della stima escursioni, senza doppio conteggio.",
+            "note": "Budget per 2, tetto 10.000 €. Importi confermati includono i saldi ancora dovuti, non solo il pagato. Tren Maya Palenque–Bacalar: 200 € totali pagati. Villahermosa–Palenque: 17 € totali per due, sostituisce il precedente importo parziale in MXN. Altri trasporti registrati: 155 € e 5.402 MXN. Tour registrati: trekking 12.917,70 MXN; Teotihuacán 3.680 MXN; Lucha Libre 1.130 MXN; Hierve el Agua 71,12 €; Night Snorkel 2.600 MXN; Ancient Canal 7.165 MXN; Chichén Itzá 332 €. Conversioni al cambio indicativo già impostato. Il residuo trasporti è una stima rivista per traghetti e altri mezzi, taxi esclusi.",
             "flightTicketPriceEuro": 1073.68,
             "flightPassengersAssumed": 2,
             "estimatedRoundtripFlightsEuro": 2147.36,
@@ -135,7 +135,7 @@ const tripData = {
             "fxDate": "2026-10-15",
             "fxSource": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-mxn.en.html",
             "hotelBookingsEuro": 1845,
-            "knownExpensesApproxEuro": 5446.75,
+            "knownExpensesApproxEuro": 6352.03,
             "pendingEstimates": [
                 {
                     "key": "esperienze",
@@ -146,10 +146,10 @@ const tripData = {
                 },
                 {
                     "key": "intercity",
-                    "label": "Altri bus, Tren Maya, traghetti e mezzi interurbani (esclusi i due bus già acquistati)",
-                    "estimateEuro": 365,
-                    "minEuro": 195,
-                    "maxEuro": 545
+                    "label": "Traghetti e altri mezzi interurbani ancora da acquistare (esclusi tutti i trasporti registrati)",
+                    "estimateEuro": 150,
+                    "minEuro": 100,
+                    "maxEuro": 250
                 },
                 {
                     "key": "taxi",
@@ -194,21 +194,24 @@ const tripData = {
                     "maxEuro": 900
                 }
             ],
-            "forecastEuro": 9294.61,
-            "forecastRemainingEuro": 705.39,
+            "forecastEuro": 9984.89,
+            "forecastRemainingEuro": 15.11,
             "documentedReservationsEuro": 2177,
             "documentedPaidEuroApprox": 1133.39,
-            "forecastLowEuro": 7934.61,
-            "forecastHighEuro": 11184.61,
+            "forecastLowEuro": 8744.89,
+            "forecastHighEuro": 11794.89,
             "experiencesAllowanceCentralEuro": 1705.39,
-            "confirmedIntercityEuro": 155,
-            "intercityEstimatedRemainingEuro": 365,
+            "confirmedIntercityEuro": 632.22,
+            "intercityEstimatedRemainingEuro": 150,
             "muyilPaidMxn": 7165,
             "muyilApproxEuro": 345.14,
             "muyilStatus": "PAGATO · Ancient Canal · 13 gennaio 2027 ore 10:00 · 2 adulti · ritiro Akumal Hotel",
             "chichenTotalEuro": 332,
             "chichenPaidEuro": 166,
-            "chichenBalanceEuro": 166
+            "chichenBalanceEuro": 166,
+            "trenMayaPaidEuro": 200,
+            "villahermosaPalenquePaidEuro": 17,
+            "additionalConfirmedEuro": 905.28
         },
         "subtitle": "29 giorni tra cultura, foreste, montagne e due oceani",
         "transportBookings": [
@@ -1625,12 +1628,12 @@ const tripData = {
                 }
             ],
             "budget": {
-                "total": "Tre tratte ADO acquistate per 2: 4.032 MXN pagati per le prime due; terza tratta 352 MXN confermati per un biglietto e importo del secondo da verificare; taxi e visite esclusi",
-                "spent": "Tre tratte ADO acquistate per 2: prime due pagate 4.032 MXN, terza del 4 gennaio 18:15 con un biglietto da 352 MXN e secondo importo da verificare; Los Susurros prenotato 4–7 gennaio",
+                "total": "Bus acquistati per 2: 4.032 MXN per Pochutla → Oaxaca → Villahermosa e 17 € totali per Villahermosa → Palenque. Taxi e visite esclusi.",
+                "spent": "Bus acquistati per 2: 4.032 MXN per Pochutla → Oaxaca → Villahermosa e 17 € totali per Villahermosa → Palenque. Taxi e visite esclusi.",
                 "items": [
                     {
                         "name": "3–4 gen · Pochutla → Oaxaca → Villahermosa → Palenque",
-                        "cost": "4.032 MXN pagati per le prime due tratte (1.030 + 3.002). Villahermosa → Palenque del 4 gennaio acquistato per due: 352 MXN confermati per un biglietto, importo dell'altro da verificare. Totale effettivo incompleto; taxi esclusi."
+                        "cost": "Prime due tratte: 4.032 MXN pagati (1.030 + 3.002). Villahermosa → Palenque del 4 gennaio: 17 € totali per due, acquistato."
                     },
                     {
                         "name": "Palenque · ingresso sito e CONANP, 2 stranieri",
@@ -1655,7 +1658,7 @@ const tripData = {
                 },
                 {
                     "name": "Villahermosa → Palenque · 4 gen 18:15–20:30",
-                    "status": "Acquistato per 2 · 352 MXN un biglietto, secondo importo da verificare",
+                    "status": "Acquistato per 2 · 17 € totali",
                     "type": "success"
                 },
                 {
@@ -1853,14 +1856,14 @@ const tripData = {
                     {
                         "icon": "🚆",
                         "title": "10 gen · Bacalar → Playa del Carmen",
-                        "desc": "Tren Maya da verificare per il 10/1/2027; taxi al porto, poi traghetto per Cozumel."
+                        "desc": "ADO acquistato: 08:10–12:20, 1.370 MXN per due. Poi porto e traghetto per Cozumel da acquistare."
                     }
                 ]
             },
             "food": "Colazione con vista sulla laguna, cucina del Quintana Roo e due cene senza fretta nel centro di Bacalar.",
             "budget": {
-                "total": "Tren Maya acquistato (importo da registrare); taxi e attività in laguna da quotare",
-                "spent": "Tren Maya del 7 gennaio acquistato, costo pagato da inserire; nessun tour in laguna confermato",
+                "total": "Tren Maya Palenque → Bacalar: 200 € totali pagati per due. Taxi e attività in laguna da quotare.",
+                "spent": "Tren Maya del 7 gennaio acquistato e pagato: 200 € per due.",
                 "items": [
                     {
                         "name": "Tour collettivo laguna o kayak · 8/9 gennaio",
@@ -1868,18 +1871,18 @@ const tripData = {
                     },
                     {
                         "name": "Tren Maya Palenque → Bacalar · 7 gennaio",
-                        "cost": "Acquistato · importo da registrare"
+                        "cost": "200 € totali per due · acquistato e pagato"
                     },
                     {
                         "name": "Bacalar → Playa del Carmen · 10 gennaio",
-                        "cost": "Trasporto da scegliere"
+                        "cost": "ADO acquistato: 1.370 MXN per due, contabilizzato nella tappa Caribe."
                     }
                 ]
             },
             "reservations": [
                 {
                     "name": "Tren Maya Palenque → Bacalar · 7 gen",
-                    "status": "Acquistato · orario e importo da inserire dai biglietti",
+                    "status": "Acquistato e pagato · 200 € totali per due",
                     "type": "success"
                 },
                 {
