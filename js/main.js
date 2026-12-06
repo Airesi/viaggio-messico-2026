@@ -800,6 +800,10 @@ function generateHotelCosts(){
                         "<th scope='col' class='py-3 px-3 text-right font-extrabold whitespace-nowrap'>Prudente</th>",
                       "</tr></thead>",
                       "<tbody class='divide-y divide-gray-100'>",
+                        "<tr><th scope='row' class='py-3 px-3 text-left font-semibold leading-snug'>Ancient Canal · Muyil · 13 gen ore 10:00 <span class='block text-[10px] font-black text-emerald-700 mt-1'>GIÀ PAGATO · 7.165 MXN per 2 · pickup Akumal Hotel</span></th>"+
+                        "<td class='py-3 px-3 text-right tabular-nums whitespace-nowrap'>"+money2(budget.muyilApproxEuro)+"</td>"+
+                        "<td class='py-3 px-3 text-right font-black tabular-nums whitespace-nowrap'>"+money2(budget.muyilApproxEuro)+"</td>"+
+                        "<td class='py-3 px-3 text-right tabular-nums whitespace-nowrap'>"+money2(budget.muyilApproxEuro)+"</td></tr>",
                         "<tr class='bg-slate-50/80'><th colspan='4' class='py-2 px-3 text-left text-[10px] uppercase tracking-wide font-black text-slate-600'>Costi definiti (compresi nel totale)</th></tr>",
                         "<tr><th scope='row' class='py-3 px-3 text-left font-semibold leading-snug'>Voli internazionali per due <span class='block text-[10px] font-normal text-gray-500 mt-1'>Importo confermato · assicurazione inclusa · pagamento da verificare</span></th>"+
                         "<td class='py-3 px-3 text-right tabular-nums whitespace-nowrap'>"+money2(budget.confirmedFlightsEuro)+"</td>"+
