@@ -123,7 +123,7 @@ const tripData = {
                 "assicurazione di viaggio (già compresa nei voli)"
             ],
             "confirmedFlightsEuro": 2147.36,
-            "note": "Budget complessivo per 2 persone, tetto €10.000 inclusi tutti i costi. Voli €2.147,36 TOTALI per due (importo confermato, assicurazione di viaggio inclusa; pagamento non verificato); hotel prenotati €1.845 (pagamenti da verificare); trekking Sierra Norte già pagato 12.917,70 MXN. Bus acquistati: Taxqueña → Oaxaca del 23–24 dicembre (103 € totali), Oaxaca → Pochutla del 30 dicembre 09:15–13:00 (52 € totali), Pochutla → Oaxaca del 3 gennaio 14:10 (1.030 MXN pagati per 2) e Oaxaca → Villahermosa del 3 gennaio 21:30 (3.002 MXN pagati per 2). Ultimi due pagati il 13/11/2026 via PayPal, totale 4.032 MXN. I precedenti 155 € sono contabilizzati separatamente; evitare doppi conteggi nel budget. Taxi Pochutla → San Agustinillo: Posada Paloma conferma che si trova un taxi de sitio fuori dalla terminal; nessuna prenotazione necessaria, tariffa da concordare. Spese rimanenti stimate: escursioni, altri trasporti, pasti, attrezzatura, souvenir, valigia extra, imprevisti. L'assicurazione inclusa nei voli non va conteggiata una seconda volta; verificare le coperture per le attività programmate.",
+            "note": "Budget complessivo per 2 persone, tetto €10.000 inclusi tutti i costi. Voli €2.147,36 TOTALI per due (importo confermato, assicurazione di viaggio inclusa; pagamento non verificato); hotel prenotati €1.845 (pagamenti da verificare); trekking Sierra Norte già pagato 12.917,70 MXN. Bus acquistati: Taxqueña → Oaxaca del 23–24 dicembre (103 € totali), Oaxaca → Pochutla del 30 dicembre 09:15–13:00 (52 € totali), Pochutla → Oaxaca del 3 gennaio 14:10 (1.030 MXN pagati per 2) e Oaxaca → Villahermosa del 3 gennaio 21:30 (3.002 MXN pagati per 2). Ultimi due pagati il 13/11/2026 via PayPal, totale 4.032 MXN. I precedenti 155 € sono contabilizzati separatamente; evitare doppi conteggi nel budget. Taxi Pochutla → San Agustinillo: Posada Paloma conferma che si trova un taxi de sitio fuori dalla terminal; nessuna prenotazione necessaria, tariffa da concordare. Spese rimanenti stimate: escursioni, altri trasporti, pasti, attrezzatura, souvenir, valigia extra, imprevisti. L'assicurazione inclusa nei voli non va conteggiata una seconda volta; verificare le coperture per le attività programmate. Ancient Canal / Muyil prenotato e pagato: 7.165 MXN totali per due, 13 gennaio 2027 ore 10:00, ritiro ad Akumal Hotel. Contabilizzato separatamente; sottratto dalla stima delle escursioni per evitare doppi conteggi. Conversione euro indicativa al cambio di budget già impostato.",
             "flightTicketPriceEuro": 1073.68,
             "flightPassengersAssumed": 2,
             "estimatedRoundtripFlightsEuro": 2147.36,
@@ -135,14 +135,14 @@ const tripData = {
             "fxDate": "2026-10-15",
             "fxSource": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-mxn.en.html",
             "hotelBookingsEuro": 1845,
-            "knownExpensesApproxEuro": 4769.61,
+            "knownExpensesApproxEuro": 5114.75,
             "pendingEstimates": [
                 {
                     "key": "esperienze",
-                    "label": "Escursioni, guide e ingressi (escluso trekking)",
-                    "estimateEuro": 1000,
-                    "minEuro": 750,
-                    "maxEuro": 1350
+                    "label": "Altre escursioni, guide e ingressi (esclusi trekking e Ancient Canal già pagati)",
+                    "estimateEuro": 654.86,
+                    "minEuro": 404.86,
+                    "maxEuro": 1004.86
                 },
                 {
                     "key": "intercity",
@@ -197,12 +197,15 @@ const tripData = {
             "forecastEuro": 9294.61,
             "forecastRemainingEuro": 705.39,
             "documentedReservationsEuro": 1845,
-            "documentedPaidEuroApprox": 622.25,
+            "documentedPaidEuroApprox": 967.39,
             "forecastLowEuro": 7934.61,
             "forecastHighEuro": 11184.61,
             "experiencesAllowanceCentralEuro": 1705.39,
             "confirmedIntercityEuro": 155,
-            "intercityEstimatedRemainingEuro": 365
+            "intercityEstimatedRemainingEuro": 365,
+            "muyilPaidMxn": 7165,
+            "muyilApproxEuro": 345.14,
+            "muyilStatus": "PAGATO · Ancient Canal · 13 gennaio 2027 ore 10:00 · 2 adulti · ritiro Akumal Hotel"
         },
         "subtitle": "29 giorni tra cultura, foreste, montagne e due oceani",
         "transportBookings": [
@@ -2095,7 +2098,7 @@ const tripData = {
             "badge": "10–16 Gen · Cozumel e Akumal · 17 Gen rientro",
             "locationText": "Bacalar → Playa del Carmen → Cozumel → Akumal → Cancún Aeroporto",
             "title": "Snorkeling a Cozumel e relax ad Akumal",
-            "description": "Cozumel e Akumal dal 10 al 16 gennaio: snorkeling notturno prenotato l'11 gennaio alle 19:30; Chichén Itzá e Muyil ancora da prenotare, giornata libera il 15. Il 17 gennaio è il rientro in Italia.",
+            "description": "Cozumel e Akumal dal 10 al 16 gennaio: snorkeling notturno l’11 alle 19:30; Ancient Canal prenotato il 13 alle 10:00 con ritiro ad Akumal Hotel. Chichén Itzá da riprogrammare; il 15 resta libero.",
             "images": [
                 "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Cozumel_Beach.jpg/640px-Cozumel_Beach.jpg"
             ],
@@ -2116,11 +2119,11 @@ const tripData = {
             "basecamp": {
                 "zone": "Cozumel → Akumal Pueblo",
                 "hotelIdea": "Prima base sul mare a Cozumel, poi Akumal Pueblo (non fronte spiaggia). Nomi, date e tariffe sono già nella scheda «Alloggi prenotati».",
-                "why": "10 gen Cozumel via traghetto, 12 gen trasferimento ad Akumal. I tour del 13 e 14 richiedono conferma del punto di raccolta presso El Ultimo Maya. Il 15 senza escursioni, il 16 aeroporto di Cancún via strada.",
+                "why": "10 gen Cozumel, 12 gen trasferimento ad Akumal. 13 gen Ancient Canal prenotato alle 10:00 con ritiro ad Akumal Hotel (punto di pickup, distinto dall’alloggio El Ultimo Maya). Chichén Itzá da riprogrammare dopo lo spostamento di Muyil al 13. Il 15 riposo, il 16 aeroporto.",
                 "tags": [
                     "🌙 Snorkeling notturno · 11 gen 19:30 · prenotato",
-                    "🏛️ Chichén Itzá · preventivo",
-                    "🌿 Muyil · preventivo",
+                    "🏛️ Chichén Itzá · data da riprogrammare",
+                    "🌿 Ancient Canal · 13 gen 10:00 · prenotato",
                     "🏖️ 15 gen · riposo"
                 ],
                 "transports": [
@@ -2138,25 +2141,30 @@ const tripData = {
                         "icon": "✈️",
                         "title": "16 gen · Akumal → CUN",
                         "desc": "Transfer privato via strada per volo AF651 ore 21:00."
+                    },
+                    {
+                        "icon": "🛶",
+                        "title": "13 gen · Ancient Canal · ore 10:00",
+                        "desc": "Prenotato per 2 · ritiro ad Akumal Hotel · fascia tour 10:00–18:00. Organizzare il tragitto dall’alloggio El Ultimo Maya al punto di pickup. Totale pagato 7.165 MXN."
                     }
                 ]
             },
             "food": "Ultimi giorni a ritmo lento: pesce fresco, frutta, piccoli locali sul mare e nessuna tabella di marcia.",
             "budget": {
-                "total": "ADO Bacalar → Playa del Carmen pagato 1.370 MXN per 2; traghetti, taxi e tour ancora da preventivare (hotel esclusi)",
-                "spent": "ADO Bacalar → Playa del Carmen del 10 gennaio acquistato per 2, 1.370 MXN pagati. Snorkeling notturno dell’11 gennaio alle 19:30 prenotato: 600 MXN pagati, 2.000 MXN ancora da saldare (totale 2.600 MXN); traghetti e altri tour da prenotare",
+                "total": "Spese confermate: ADO 1.370 MXN; Night Snorkel 2.600 MXN; Ancient Canal 7.165 MXN per due. Traghetti, taxi e Chichén Itzá ancora da definire.",
+                "spent": "ADO 1.370 MXN pagati; Night Snorkel 600 MXN pagati e 2.000 MXN da saldare; Ancient Canal del 13 gennaio pagato 7.165 MXN. Pagato documentato in questa area: 9.135 MXN.",
                 "items": [
                     {
                         "name": "Night Snorkel Cozumel · 11 gen ore 19:30 · prenotato",
                         "cost": "2.600 MXN totali · 600 MXN pagati, 2.000 MXN da saldare; taxi escluso"
                     },
                     {
-                        "name": "Chichén Itzá · 13 gen · tour da Akumal",
+                        "name": "Chichén Itzá · data da riprogrammare · da Akumal",
                         "cost": "1.300 MXN/persona oppure 75 USD/persona pubblicizzati"
                     },
                     {
-                        "name": "Muyil / Sian Ka’an · 14 gen · 2 adulti",
-                        "cost": "3.380 MXN/persona Midday + ~225 MXN tassa federale (cooperativa); alternativa da quotare"
+                        "name": "Ancient Canal · 13 gen ore 10:00 · 2 adulti · prenotato",
+                        "cost": "7.165 MXN totali pagati · pickup Akumal Hotel"
                     }
                 ]
             },
@@ -2177,14 +2185,14 @@ const tripData = {
                     "type": "warning"
                 },
                 {
-                    "name": "Tour collettivo Chichén Itzá · 13 gen · 2 operatori da contattare",
-                    "status": "Da richiedere prezzo finale e pickup ad Akumal",
+                    "name": "Chichén Itzá · data da riprogrammare",
+                    "status": "Non prenotato · il 13 è occupato da Ancient Canal",
                     "type": "warning"
                 },
                 {
-                    "name": "Ancient Canal Midday · 14 gen · 10:00–18:00 · da Akumal",
-                    "status": "Da prenotare · confermare pickup a El Ultimo Maya, Akumal Pueblo",
-                    "type": "warning"
+                    "name": "Ancient Canal · 13 gen ore 10:00 · pickup Akumal Hotel",
+                    "status": "Prenotato e pagato · 7.165 MXN totali per 2",
+                    "type": "success"
                 },
                 {
                     "name": "Transfer Akumal → CUN · 16 gen",
@@ -2352,10 +2360,58 @@ const tripData = {
                 {
                     "id": "5-jan13",
                     "dayName": "Giorno 24 (13 Gen)",
-                    "title": "Chichén Itzá: tour collettivo da Akumal",
+                    "title": "Ancient Canal · prenotato · 10:00–18:00",
+                    "location": "Akumal Hotel → Muyil / Sian Ka’an → Akumal",
+                    "shortDesc": "Prenotato · 13 gennaio ore 10:00 · ritiro ad Akumal Hotel · 7.165 MXN pagati in totale per due.",
+                    "fullDesc": "<p><strong>13 gennaio 2027 · Ancient Canal Midday prenotato alle 10:00</strong>, con Community Tours Sian Ka’an. Fascia indicativa 10:00–18:00: barca sulle lagune, flottazione nel canale, guida e pranzo tradizionale.</p><p><strong>Ritiro ad Akumal Hotel</strong>, distinto dall’alloggio El Ultimo Maya ad Akumal Pueblo: organizzare il tragitto al punto di raccolta e fare riferimento alla conferma per l’orario esatto. <strong>Totale pagato per due: 7.165 MXN.</strong> L’importo sostituisce le precedenti stime; non aggiungere nuovamente le quote stimate. Eventuali esclusioni solo se indicate nella conferma.</p>",
+                    "links": [
+                        {
+                            "text": "🌿 Programma Ancient Canal · cooperativa",
+                            "url": "https://siankaantours.com.mx/experiences/ancient-canal-tour-sian-kaan/"
+                        }
+                    ],
+                    "operationalNotes": [
+                        "Prenotato per il 13 gennaio alle 10:00; ritiro ad Akumal Hotel.",
+                        "Organizzare il tragitto El Ultimo Maya → Akumal Hotel; controllare il punto preciso nella conferma.",
+                        "7.165 MXN pagati complessivamente per 2 persone.",
+                        "Chichén Itzá, prima previsto il 13, resta da riprogrammare; nessuna prenotazione confermata."
+                    ],
+                    "images": [
+                        "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sitio_arqueol%C3%B3gico_de_Muyil.JPG"
+                    ],
+                    "imageCredits": [
+                        {
+                            "author": "Pedro Montes Campos",
+                            "license": "CC BY-SA 4.0",
+                            "url": "https://commons.wikimedia.org/wiki/File:Sitio%20arqueol%C3%B3gico%20de%20Muyil.JPG",
+                            "caption": "Sito archeologico di Muyil"
+                        }
+                    ],
+                    "route": [
+                        {
+                            "name": "Akumal · località di partenza",
+                            "coords": [
+                                20.3988,
+                                -87.3173
+                            ]
+                        },
+                        {
+                            "name": "Muyil · sito archeologico",
+                            "coords": [
+                                20.075913,
+                                -87.614022
+                            ]
+                        }
+                    ],
+                    "routeNote": "Punti geografici orientativi: collegamento schematico, non un percorso stradale o il luogo esatto di pickup. Trasporti e fermate sono da verificare."
+                },
+                {
+                    "id": "5-jan14",
+                    "dayName": "Giorno 25 (14 Gen)",
+                    "title": "Giornata da definire · Chichén Itzá da riprogrammare",
                     "location": "Akumal → Chichén Itzá → Akumal",
-                    "shortDesc": "Tour guidato di un giorno, senza guidare. Due operatori da contattare; pickup da confermare.",
-                    "fullDesc": "<p><strong>13 gennaio: Chichén Itzá.</strong> Escursione guidata collettiva da Akumal <strong>NON prenotata</strong>. Dare priorità ad almeno due ore effettive nel sito archeologico, ingresso e tasse per stranieri inclusi e pickup da <strong>El Ultimo Maya</strong> o punto praticabile. I due operatori, i costi e le domande da inviare sono nel riquadro <strong>«Tour da contattare»</strong>.</p>",
+                    "shortDesc": "Il tour di Chichén Itzá non è prenotato: data da definire, dopo la conferma di Muyil il 13.",
+                    "fullDesc": "<p><strong>14 gennaio: programma da definire.</strong> Chichén Itzá resta da prenotare e riprogrammare: il precedente 13 gennaio è ora occupato da Ancient Canal confermato. Il 14 è una possibilità da verificare, non una nuova prenotazione.</p>",
                     "links": [
                         {
                             "text": "🏛️ Chichén Itzá · informazioni INAH",
@@ -2363,8 +2419,8 @@ const tripData = {
                         }
                     ],
                     "operationalNotes": [
-                        "Tour Chichén Itzá NON prenotato: confermare pickup e rientro realmente praticabili a El Ultimo Maya, Akumal Pueblo.",
-                        "Richiedere un prezzo per due che specifichi biglietto INAH, quota aggiuntiva statale e tempo reale nel sito; gli orari ordinari INAH sono 08:00–16:00, ultimo accesso alle 15:00."
+                        "Chichén Itzá non prenotato: nuova data da definire.",
+                        "Partenza da Akumal; confermare pickup e prezzo finale per due."
                     ],
                     "images": [
                         "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/El_Castillo%2C_Chichen_Itza.jpg/640px-El_Castillo%2C_Chichen_Itza.jpg"
@@ -2390,57 +2446,6 @@ const tripData = {
                             "coords": [
                                 20.68274,
                                 -88.56865
-                            ]
-                        }
-                    ],
-                    "routeNote": "Punti geografici orientativi: collegamento schematico, non un percorso stradale o il luogo esatto di pickup. Trasporti e fermate sono da verificare."
-                },
-                {
-                    "id": "5-jan14",
-                    "dayName": "Giorno 25 (14 Gen)",
-                    "title": "Ancient Canal · Sian Ka’an · 10:00–18:00",
-                    "location": "Akumal → Muyil / Sian Ka’an → Akumal",
-                    "shortDesc": "14 gennaio · 10:00–18:00 · Ancient Canal Midday con partenza da Akumal. Da prenotare.",
-                    "fullDesc": "<p><strong>14 gennaio 2027 · 10:00–18:00 · Ancient Canal (Midday)</strong> con <strong>Community Tours Sian Ka’an</strong>, partenza e rientro ad <strong>Akumal</strong>. Barca sulle lagune fino a Boca Paila, flottazione nel canale antico, guida locale e pranzo tradizionale.</p><p><strong>DA PRENOTARE — nessun pagamento effettuato.</strong> Usare il link di acquisto e selezionare il <strong>14 gennaio, opzione delle 10:00</strong>. Confermare il punto e l’orario esatti del pickup presso <strong>El Ultimo Maya, Akumal Pueblo</strong>; fascia indicativa del tour 10:00–18:00. Il 15 resta libero per mare e riposo.</p>",
-                    "links": [
-    {
-        "text": "🎟️ Acquista Ancient Canal · seleziona 14 gennaio, ore 10:00",
-        "url": "https://fareharbor.com/embeds/book/siankaantours/items/?flow=1403928&full-items=yes&back=https://siankaantours.com.mx/experiences/ancient-canal-tour-sian-kaan/&g4=yes"
-    },
-    {
-        "text": "🌿 Programma Ancient Canal · cooperativa",
-        "url": "https://siankaantours.com.mx/experiences/ancient-canal-tour-sian-kaan/"
-    }
-],
-                    "operationalNotes": [
-    "DA PRENOTARE: Ancient Canal Midday, 14 gennaio 2027, ore 10:00–18:00, partenza da Akumal.",
-    "Confermare pickup e rientro presso El Ultimo Maya ad Akumal Pueblo e orario preciso di raccolta.",
-    "Tassa federale riserva extra: verificare importo aggiornato e prezzo finale 2027. Le rovine principali di Muyil non risultano incluse nel programma Ancient Canal."
-],
-                    "images": [
-                        "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sitio_arqueol%C3%B3gico_de_Muyil.JPG"
-                    ],
-                    "imageCredits": [
-                        {
-                            "author": "Pedro Montes Campos",
-                            "license": "CC BY-SA 4.0",
-                            "url": "https://commons.wikimedia.org/wiki/File:Sitio%20arqueol%C3%B3gico%20de%20Muyil.JPG",
-                            "caption": "Sito archeologico di Muyil"
-                        }
-                    ],
-                    "route": [
-                        {
-                            "name": "Akumal · località di partenza",
-                            "coords": [
-                                20.3988,
-                                -87.3173
-                            ]
-                        },
-                        {
-                            "name": "Muyil · sito archeologico",
-                            "coords": [
-                                20.075913,
-                                -87.614022
                             ]
                         }
                     ],
@@ -2545,10 +2550,10 @@ const tripData = {
             "hotelSearches": [],
             "tourContacts": [
                 {
-                    "date": "13 gennaio 2027",
+                    "date": "Data da riprogrammare",
                     "destination": "Chichén Itzá",
                     "kind": "Intera giornata · senza auto",
-                    "intro": "Da Akumal con tour collettivo: privilegiare trasporto A/R, guida e imposte INAH incluse. Prezzi indicativi dei siti, NON preventivi confermati per la data.",
+                    "intro": "Chichén Itzá non prenotato: il precedente 13 gennaio è ora occupato da Ancient Canal. Verificare una nuova data con partenza da Akumal.",
                     "providers": [
                         {
                             "name": "Chichen Itza Tours · Classic Riviera Maya",
@@ -2569,7 +2574,7 @@ const tripData = {
                         },
                         {
                             "name": "Vive Cancún · Chichén económico Riviera Maya",
-                            "price": "1.300 MXN per adulto pubblicizzati, 2.600 MXN per due, con ingresso e tasse dichiarati inclusi: confermare validità il 13/01/2027.",
+                            "price": "1.300 MXN per adulto pubblicizzati, 2.600 MXN per due, con ingresso e tasse dichiarati inclusi: confermare validità per la nuova data.",
                             "pickup": "Annuncia partenza dai punti/hotel della Riviera Maya, ma serve conferma ESPLICITA per El Ultimo Maya ad Akumal Pueblo e dell'eventuale supplemento.",
                             "includes": "Trasporto A/R, guida bilingue, ingresso Chichén, buffet, cenote e breve Valladolid.",
                             "caution": "Prevede anche rituale maya e tempo per acquisti/artigianato: chiedere se le soste commerciali sono obbligatorie. Bevande e noleggio giubbotto al cenote esclusi.",
@@ -2585,43 +2590,38 @@ const tripData = {
                             ]
                         }
                     ],
-                    "questions": "Per 2 adulti il 13/01/2027: pickup e ritorno esattamente a El Ultimo Maya, Avenida Gonzalo Guerrero Manzana 6 Lote 3, Akumal Pueblo, prezzo finale con biglietti e tutte le imposte per stranieri, orari reali, durata della visita guidata, sosta cenote/Valladolid e eventuali soste commerciali."
+                    "questions": "Per 2 adulti in data da definire: pickup e ritorno esattamente a El Ultimo Maya, Avenida Gonzalo Guerrero Manzana 6 Lote 3, Akumal Pueblo, prezzo finale con biglietti e tutte le imposte per stranieri, orari reali, durata della visita guidata, sosta cenote/Valladolid e eventuali soste commerciali."
                 },
                 {
-                    
-    "date": "14 gennaio 2027",
-    "destination": "Ancient Canal · Sian Ka’an",
-    "kind": "14 gennaio · 10:00–18:00 · partenza da Akumal · da prenotare",
-    "intro": "Scelto Ancient Canal Midday con Community Tours Sian Ka’an. Ancora da prenotare; selezionare il 14 gennaio 2027 alle 10:00 nel calendario.",
-    "providers": [
-        {
-            "name": "Community Tours Sian Ka’an · Ancient Canal",
-            "price": "Midday pubblicizzato a 3.380 MXN per adulto (6.760 MXN in due) con transfer Akumal incluso; tassa federale riserva extra circa 225 MXN/persona, oltre a eventuali commissioni.",
-            "pickup": "Il tour Midday delle 10:00 include il transfer A/R da Akumal e Aventuras Akumal; per l'Early 06:00 è previsto un supplemento di 320 MXN/persona. Chiedere se il prelievo raggiunge El Ultimo Maya ad Akumal Pueblo, non solo la costa di Akumal.",
-            "includes": "Cooperativa maya locale, barca sulle lagune, flottazione nel canale antico, guida e pranzo tradizionale.",
-            "caution": "Verificare visita alle rovine di Muyil inclusa o meno, tassa federale aggiornata, eventuali commissioni e prezzo 2027. Il tour Midday occupa buona parte della giornata.",
-            "contacts": [
-                {
-                    "label": "Acquista Ancient Canal · 14 gennaio ore 10:00",
-                    "url": "https://fareharbor.com/embeds/book/siankaantours/items/?flow=1403928&full-items=yes&back=https://siankaantours.com.mx/experiences/ancient-canal-tour-sian-kaan/&g4=yes"
-                },
-                {
-                    "label": "Tour della cooperativa",
-                    "url": "https://siankaantours.com.mx/experiences/ancient-canal-tour-sian-kaan/"
-                },
-                {
-                    "label": "WhatsApp +52 984 114 0750",
-                    "url": "https://wa.me/529841140750"
-                },
-                {
-                    "label": "Email prenotazioni",
-                    "url": "mailto:reservacionesctsk@siankaantours.com.mx"
+                    "date": "13 gennaio 2027",
+                    "destination": "Ancient Canal · Sian Ka’an",
+                    "kind": "PRENOTATO · ore 10:00 · ritiro Akumal Hotel",
+                    "intro": "Ancient Canal Midday confermato e pagato: 7.165 MXN totali per due. Fascia indicativa 10:00–18:00.",
+                    "providers": [
+                        {
+                            "name": "Community Tours Sian Ka’an · Ancient Canal",
+                            "price": "7.165 MXN totali pagati per 2 adulti, importo comunicato dall’utente.",
+                            "pickup": "Ritiro confermato ad Akumal Hotel; alloggio a El Ultimo Maya, Akumal Pueblo. Organizzare il tragitto al punto di raccolta.",
+                            "includes": "Cooperativa maya locale, barca sulle lagune, flottazione nel canale antico, guida e pranzo tradizionale.",
+                            "caution": "Usare la conferma per punto preciso, orario e condizioni. Nessuna quota stimata da sommare nuovamente al totale pagato.",
+                            "contacts": [
+                                {
+                                    "label": "Tour della cooperativa",
+                                    "url": "https://siankaantours.com.mx/experiences/ancient-canal-tour-sian-kaan/"
+                                },
+                                {
+                                    "label": "WhatsApp +52 984 114 0750",
+                                    "url": "https://wa.me/529841140750"
+                                },
+                                {
+                                    "label": "Email prenotazioni",
+                                    "url": "mailto:reservacionesctsk@siankaantours.com.mx"
+                                }
+                            ]
+                        }
+                    ],
+                    "questions": "Prenotazione effettuata: conservare conferma e verificare indicazioni operative del pickup ad Akumal Hotel."
                 }
-            ]
-        }
-    ],
-    "questions": "Confermare per 2 adulti il 14/01/2027 Ancient Canal Midday 10:00–18:00, pickup e rientro a El Ultimo Maya, Akumal Pueblo, orario preciso e prezzo finale con tassa CONANP e commissioni."
-}
             ],
             "overview": {
                 "intro": "Cozumel e Akumal dal 10 al 16 gennaio per mare, archeologia e natura; rientro a Milano il 17.",
@@ -2636,16 +2636,16 @@ const tripData = {
                     {
                         "icon": "🏛️",
                         "title": "Chichén Itzá",
-                        "detail": "13 gen · tour collettivo da Akumal.",
+                        "detail": "Data da riprogrammare · tour da Akumal non prenotato",
                         "state": "Da prenotare",
-                        "dayId": "5-jan13"
+                        "dayId": "5-jan14"
                     },
                     {
                         "icon": "🌿",
-                        "title": "Muyil e Sian Ka’an",
-                        "detail": "14 gen · 10:00–18:00 · Ancient Canal Midday da Akumal.",
-                        "state": "Da prenotare",
-                        "dayId": "5-jan14"
+                        "title": "Ancient Canal · Sian Ka’an",
+                        "detail": "13 gen 10:00–18:00 · pickup Akumal Hotel · 7.165 MXN pagati per due",
+                        "state": "Prenotato",
+                        "dayId": "5-jan13"
                     },
                     {
                         "icon": "🏖️",
@@ -2812,7 +2812,7 @@ const tripData = {
                 20.078,
                 -87.615
             ],
-            "days": "14 Gen"
+            "days": "13 Gen · ore 10:00 · prenotato"
         },
         {
             "areaId": 5,
