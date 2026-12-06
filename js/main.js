@@ -808,7 +808,11 @@ function generateHotelCosts(){
                         "<td class='py-3 px-3 text-right tabular-nums whitespace-nowrap'>"+money2(budget.chichenTotalEuro)+"</td>"+
                         "<td class='py-3 px-3 text-right font-black tabular-nums whitespace-nowrap'>"+money2(budget.chichenTotalEuro)+"</td>"+
                         "<td class='py-3 px-3 text-right tabular-nums whitespace-nowrap'>"+money2(budget.chichenTotalEuro)+"</td></tr>",
-                        "<tr class='bg-slate-50/80'><th colspan='4' class='py-2 px-3 text-left text-[10px] uppercase tracking-wide font-black text-slate-600'>Costi definiti (compresi nel totale)</th></tr>",
+                        "<tr><th scope='row' class='py-3 px-3 text-left font-semibold leading-snug'>Altre prenotazioni registrate <span class='block text-[10px] font-normal text-gray-500 mt-1'>Tren Maya 200 €; Villahermosa–Palenque 17 €; altri bus e tour già registrati nelle tappe. Include saldi dovuti.</span></th>"+
+"<td class='py-3 px-3 text-right tabular-nums whitespace-nowrap'>"+money2(budget.additionalConfirmedEuro)+"</td>"+
+"<td class='py-3 px-3 text-right font-black tabular-nums whitespace-nowrap'>"+money2(budget.additionalConfirmedEuro)+"</td>"+
+"<td class='py-3 px-3 text-right tabular-nums whitespace-nowrap'>"+money2(budget.additionalConfirmedEuro)+"</td></tr>",
+"<tr class='bg-slate-50/80'><th colspan='4' class='py-2 px-3 text-left text-[10px] uppercase tracking-wide font-black text-slate-600'>Costi definiti (compresi nel totale)</th></tr>",
                         "<tr><th scope='row' class='py-3 px-3 text-left font-semibold leading-snug'>Voli internazionali per due <span class='block text-[10px] font-normal text-gray-500 mt-1'>Importo confermato · assicurazione inclusa · pagamento da verificare</span></th>"+
                         "<td class='py-3 px-3 text-right tabular-nums whitespace-nowrap'>"+money2(budget.confirmedFlightsEuro)+"</td>"+
                         "<td class='py-3 px-3 text-right font-black tabular-nums whitespace-nowrap'>"+money2(budget.confirmedFlightsEuro)+"</td>"+
