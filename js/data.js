@@ -123,7 +123,7 @@ const tripData = {
                 "assicurazione di viaggio (già compresa nei voli)"
             ],
             "confirmedFlightsEuro": 2147.36,
-            "note": "Budget per 2, tetto 10.000 €. Importi confermati includono i saldi ancora dovuti, non solo il pagato. Tren Maya Palenque–Bacalar: 200 € totali pagati. Villahermosa–Palenque: 17 € totali per due, sostituisce il precedente importo parziale in MXN. Altri trasporti registrati: 155 € e 5.402 MXN. Tour registrati: trekking 12.917,70 MXN; Teotihuacán 3.680 MXN; Lucha Libre 1.130 MXN; Hierve el Agua 71,12 €; Night Snorkel 2.600 MXN; Ancient Canal 7.165 MXN; Chichén Itzá 332 €. Conversioni al cambio indicativo già impostato. Il residuo trasporti è una stima rivista per traghetti e altri mezzi, taxi esclusi. Monte Albán prenotato il 29 dicembre alle 09:00 con Lescas Tours via Booking: 50 € totali per due, pagamento non specificato; 420 MXN di ingressi esclusi restano nelle stime. I 50 € sostituiscono parte della stima escursioni.",
+            "note": "Budget per 2, tetto 10.000 €. Importi confermati includono i saldi ancora dovuti, non solo il pagato. Tren Maya Palenque–Bacalar: 200 € totali pagati. Villahermosa–Palenque: 17 € totali per due, sostituisce il precedente importo parziale in MXN. Altri trasporti registrati: 155 € e 5.402 MXN. Tour registrati: trekking 12.917,70 MXN; Teotihuacán 3.680 MXN; Lucha Libre 1.130 MXN; Hierve el Agua 71,12 €; Night Snorkel 2.600 MXN; Ancient Canal 7.165 MXN; Chichén Itzá 332 €. Conversioni al cambio indicativo già impostato. Il residuo trasporti è una stima rivista per traghetti e altri mezzi, taxi esclusi. Monte Albán prenotato il 29 dicembre alle 09:00 con Lescas Tours via Booking: 50 € totali per due già pagati; 420 MXN di ingressi esclusi restano nelle stime. I 50 € sostituiscono parte della stima escursioni.",
             "flightTicketPriceEuro": 1073.68,
             "flightPassengersAssumed": 2,
             "estimatedRoundtripFlightsEuro": 2147.36,
@@ -197,7 +197,7 @@ const tripData = {
             "forecastEuro": 9984.89,
             "forecastRemainingEuro": 15.11,
             "documentedReservationsEuro": 2227,
-            "documentedPaidEuroApprox": 1133.39,
+            "documentedPaidEuroApprox": 1183.39,
             "forecastLowEuro": 8744.89,
             "forecastHighEuro": 11794.89,
             "experiencesAllowanceCentralEuro": 1705.39,
@@ -212,7 +212,8 @@ const tripData = {
             "trenMayaPaidEuro": 200,
             "villahermosaPalenquePaidEuro": 17,
             "additionalConfirmedEuro": 955.28,
-            "monteAlbanTotalEuro": 50
+            "monteAlbanTotalEuro": 50,
+            "monteAlbanPaidEuro": 50
         },
         "subtitle": "29 giorni tra cultura, foreste, montagne e due oceani",
         "transportBookings": [
@@ -656,7 +657,7 @@ const tripData = {
                 "items": [
                     {
                         "name": "Monte Albán · 29 dic ore 09:00 · 2 persone",
-                        "cost": "Tour prenotato: 50 € totali (25 € a persona), pagamento da verificare. Ingressi esclusi: 420 MXN per due indicati, da pagare separatamente."
+                        "cost": "Tour prenotato: 50 € totali (25 € a persona), già pagati. Ingressi esclusi: 420 MXN per due indicati, da pagare separatamente."
                     },
                     {
                         "name": "Civitatis · Hierve el Agua · 25 dic · 2 persone",
@@ -681,7 +682,7 @@ const tripData = {
                 },
                 {
                     "name": "Monte Albán · 29 dic ore 09:00 · Lescas Tours / Booking",
-                    "status": "Prenotato per 2 · 50 € · ingressi esclusi",
+                    "status": "Prenotato e pagato per 2 · 50 € · ingressi esclusi",
                     "type": "success"
                 },
                 {
@@ -889,7 +890,7 @@ const tripData = {
                     "title": "Monte Albán · tour prenotato alle 09:00",
                     "location": "Zócalo · Lescas Tours → Monte Albán → Oaxaca",
                     "shortDesc": "Tour guidato di 3–4 ore prenotato tramite Booking. 50 € per due; ingressi esclusi.",
-                    "fullDesc": "<p><strong>29 dicembre 2026, ore 09:00 · Monte Albán, tour guidato prenotato tramite Booking con Lescas Tours.</strong> Ritrovo in General Antonio de León, davanti alla Cattedrale dello Zócalo: cercare il logo Lescas Co Tours. Raggiungere il punto dal Cazomalli con anticipo; fare riferimento al voucher.</p><p>Durata 3–4 ore, trasporto in veicolo con aria condizionata e visita guidata. <strong>Tour: 50 € totali per due; pagamento non specificato.</strong> Ingresso escluso: 210 MXN a persona indicati nella scheda, <strong>420 MXN per due da pagare separatamente</strong>. Lingua selezionata e orario di rientro secondo conferma.</p><p>Pomeriggio libero a Oaxaca per pranzo, mercati e preparazione per la costa.</p>",
+                    "fullDesc": "<p><strong>29 dicembre 2026, ore 09:00 · Monte Albán, tour guidato prenotato tramite Booking con Lescas Tours.</strong> Ritrovo in General Antonio de León, davanti alla Cattedrale dello Zócalo: cercare il logo Lescas Co Tours. Raggiungere il punto dal Cazomalli con anticipo; fare riferimento al voucher.</p><p>Durata 3–4 ore, trasporto in veicolo con aria condizionata e visita guidata. <strong>Tour: 50 € totali per due, già pagati.</strong> Ingresso escluso: 210 MXN a persona indicati nella scheda, <strong>420 MXN per due da pagare separatamente</strong>. Lingua selezionata e orario di rientro secondo conferma.</p><p>Pomeriggio libero a Oaxaca per pranzo, mercati e preparazione per la costa.</p>",
                     "images": [
                         "https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=400&q=80"
                     ],
@@ -926,7 +927,7 @@ const tripData = {
                     "operationalNotes": [
                         "Prenotato il 29 dicembre alle 09:00 per due; controllare voucher e lingua della guida.",
                         "Ritrovo da Lescas Tours allo Zócalo, non pickup in hotel.",
-                        "50 € totali tour; 420 MXN ingressi esclusi. Stato pagamento tour da verificare."
+                        "50 € totali tour; 420 MXN ingressi esclusi. Tour già pagato."
                     ]
                 }
             ],
