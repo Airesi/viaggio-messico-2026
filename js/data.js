@@ -1943,7 +1943,7 @@ const tripData = {
                     "title": "Bacalar: il primo giorno sulla laguna",
                     "location": "Bacalar · Laguna dei Sette Colori",
                     "shortDesc": "Kayak nella laguna e pomeriggio di completo relax: acqua dolce, non mare.",
-                    "fullDesc": "<p>Giornata completa sulla <strong>Laguna dei Sette Colori</strong>: kayak o breve uscita guidata a basso impatto e balneazione dove consentita. Proteggere gli stromatoliti e rispettare le eventuali chiusure ambientali.</p><p>La base si trova in paese: scegliere un accesso pubblico o un balneario sulla laguna. Il pernottamento non comprende un pontile privato.</p>",
+                    "fullDesc": "<p>Giornata completa sulla <strong>Laguna dei Sette Colori</strong>: kayak o breve uscita guidata a basso impatto e balneazione dove consentita. Proteggere gli stromatoliti e rispettare le eventuali chiusure ambientali.</p><p>La base è in paese, senza pontile privato. Per le ore libere scegliere <strong>El Aserradero</strong> (Calle 14, accesso indicato gratuito), il <strong>pontile di Calle 36</strong> oppure un pranzo lungo a <strong>La Playita</strong> (Calle 26, consumazioni a pagamento). Sono opzioni flessibili, non prenotazioni; dettagli e link nelle card dei posti consigliati.</p>",
                     "images": [
                         "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Bacalar_lagoon.jpg/640px-Bacalar_lagoon.jpg"
                     ],
@@ -2055,7 +2055,7 @@ const tripData = {
                     }
                 ],
                 "tips": [
-                    "L'hotel è in centro, non direttamente sulla laguna: scegliere un accesso consentito.",
+                    "Per bagno e relax: El Aserradero (accesso indicato gratuito), pontile di Calle 36 o La Playita con consumazione. Dettagli nelle card dei posti consigliati.",
                     "Proteggere gli stromatoliti e verificare chiusure ambientali.",
                     "Per il 7 gennaio: Tren Maya acquistato; taxi richiedibile entro il 5 gennaio. Check-in a mezzanotte confermato."
                 ]
@@ -2082,10 +2082,26 @@ const tripData = {
                 {
                     "name": "La Playita",
                     "kind": "Mangiare e rilassarsi sulla laguna",
-                    "where": "Costera · fronte acqua",
-                    "description": "Cucina fusion, cocktail e vista sulla laguna: più una pausa lunga che un semplice pasto.",
-                    "tip": "Locale conosciuto e talvolta vivace: andarci di giorno per la vista.",
+                    "where": "Avenida 1 / Costera · angolo Calle 26",
+                    "description": "Ristorante con giardino ombreggiato affacciato sulla laguna: per un pranzo lungo, qualcosa da bere e qualche ora di relax.",
+                    "tip": "Consumazioni a pagamento; verificare condizioni per accesso all’acqua ed eventuale minimo di spesa. Non è un pontile pubblico gratuito.",
                     "url": "https://www.laplayitabacalar.com/"
+                },
+                {
+                    "name": "El Aserradero",
+                    "kind": "Pontile pubblico · bagno e relax",
+                    "where": "Costera · Calle 14",
+                    "description": "Accesso pubblico alla laguna con pontile: opzione semplice ed economica per nuotare e fermarsi sull’acqua, senza servizi da beach club garantiti.",
+                    "tip": "Accesso indicato come gratuito; verificare sul posto apertura e regole. Portare telo e acqua.",
+                    "url": "https://soybacalar.com/informacion/muelles"
+                },
+                {
+                    "name": "Pontile di Calle 36",
+                    "kind": "Accesso pubblico · pausa sulla laguna",
+                    "where": "Estremità nord di Avenida 1 · Calle 36",
+                    "description": "Pontile essenziale per ammirare la laguna e fare il bagno dove consentito. Non aspettarsi lettini o servizi da stabilimento.",
+                    "tip": "Eventuale quota e condizioni d’accesso da verificare sul posto; distinto dalle altre strutture dell’Ecoparque.",
+                    "url": "https://soybacalar.com/informacion/muelles"
                 }
             ],
             "heroCredit": {
