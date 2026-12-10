@@ -123,7 +123,7 @@ const tripData = {
                 "assicurazione di viaggio (già compresa nei voli)"
             ],
             "confirmedFlightsEuro": 2147.36,
-            "note": "Budget per 2, tetto 10.000 €. Importi confermati includono i saldi ancora dovuti, non solo il pagato. Tren Maya Palenque–Bacalar: 200 € totali pagati. Villahermosa–Palenque: 17 € totali per due, sostituisce il precedente importo parziale in MXN. Altri trasporti registrati: 155 € e 5.402 MXN. Tour registrati: trekking 12.917,70 MXN; Teotihuacán 3.680 MXN; Lucha Libre 1.130 MXN; Hierve el Agua 71,12 €; Night Snorkel 2.600 MXN; Ancient Canal 7.165 MXN; Chichén Itzá 332 €. Conversioni al cambio indicativo già impostato. Il residuo trasporti è una stima rivista per traghetti e altri mezzi, taxi esclusi.",
+            "note": "Budget per 2, tetto 10.000 €. Importi confermati includono i saldi ancora dovuti, non solo il pagato. Tren Maya Palenque–Bacalar: 200 € totali pagati. Villahermosa–Palenque: 17 € totali per due, sostituisce il precedente importo parziale in MXN. Altri trasporti registrati: 155 € e 5.402 MXN. Tour registrati: trekking 12.917,70 MXN; Teotihuacán 3.680 MXN; Lucha Libre 1.130 MXN; Hierve el Agua 71,12 €; Night Snorkel 2.600 MXN; Ancient Canal 7.165 MXN; Chichén Itzá 332 €. Conversioni al cambio indicativo già impostato. Il residuo trasporti è una stima rivista per traghetti e altri mezzi, taxi esclusi. Monte Albán prenotato il 29 dicembre alle 09:00 con Lescas Tours via Booking: 50 € totali per due, pagamento non specificato; 420 MXN di ingressi esclusi restano nelle stime. I 50 € sostituiscono parte della stima escursioni.",
             "flightTicketPriceEuro": 1073.68,
             "flightPassengersAssumed": 2,
             "estimatedRoundtripFlightsEuro": 2147.36,
@@ -135,14 +135,14 @@ const tripData = {
             "fxDate": "2026-10-15",
             "fxSource": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-mxn.en.html",
             "hotelBookingsEuro": 1845,
-            "knownExpensesApproxEuro": 6352.03,
+            "knownExpensesApproxEuro": 6402.03,
             "pendingEstimates": [
                 {
                     "key": "esperienze",
-                    "label": "Altre escursioni, guide e ingressi (esclusi trekking, Ancient Canal e Chichén Itzá)",
-                    "estimateEuro": 322.86,
-                    "minEuro": 72.86,
-                    "maxEuro": 672.86
+                    "label": "Altre escursioni, guide e ingressi (esclusi trekking, Ancient Canal e Chichén Itzá); Monte Albán: tour escluso, ingressi ancora inclusi nella stima",
+                    "estimateEuro": 272.86,
+                    "minEuro": 22.86,
+                    "maxEuro": 622.86
                 },
                 {
                     "key": "intercity",
@@ -196,7 +196,7 @@ const tripData = {
             ],
             "forecastEuro": 9984.89,
             "forecastRemainingEuro": 15.11,
-            "documentedReservationsEuro": 2177,
+            "documentedReservationsEuro": 2227,
             "documentedPaidEuroApprox": 1133.39,
             "forecastLowEuro": 8744.89,
             "forecastHighEuro": 11794.89,
@@ -211,7 +211,8 @@ const tripData = {
             "chichenBalanceEuro": 166,
             "trenMayaPaidEuro": 200,
             "villahermosaPalenquePaidEuro": 17,
-            "additionalConfirmedEuro": 905.28
+            "additionalConfirmedEuro": 955.28,
+            "monteAlbanTotalEuro": 50
         },
         "subtitle": "29 giorni tra cultura, foreste, montagne e due oceani",
         "transportBookings": [
@@ -605,7 +606,7 @@ const tripData = {
             "badge": "24–29 Dic • Oaxaca, Pueblos Mancomunados e Caminos Reales",
             "locationText": "Oaxaca · Monte Albán · Sierra Norte · Oaxaca",
             "title": "Tradizioni zapoteche e trekking nella Sierra Norte",
-            "description": "Oaxaca: Monte Albán il 24, Hierve el Agua prenotato il 25, Caminos Reales 26–28 dicembre già pagato; il 29 resta libero.",
+            "description": "Oaxaca e Vigilia il 24, Hierve el Agua prenotato il 25, Caminos Reales 26–28 dicembre e Monte Albán prenotato il 29 alle 09:00.",
             "images": [
                 "assets/img/Oaxaca_Ciudad.png",
                 "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1200&q=85"
@@ -627,9 +628,9 @@ const tripData = {
                         "desc": "Bus acquistato Taxqueña 23/12 22:30 → Oaxaca 24/12 05:30. Raggiungere Hotel Cazomalli a Jalatlaco e chiedere deposito zaini prima del check-in; terminal di arrivo da controllare sul biglietto. Costo bus (€103 per 2) nel budget trasporti interurbani."
                     },
                     {
-                        "icon": "🚕",
-                        "title": "24 dic · Oaxaca → Monte Albán",
-                        "desc": "Organizzare andata e ritorno al sito archeologico dopo aver lasciato gli zaini. Verificare orari festivi INAH del 24 dicembre e modalità del ritorno."
+                        "icon": "🚐",
+                        "title": "29 dic · Monte Albán · ore 09:00",
+                        "desc": "Tour Lescas Tours prenotato tramite Booking. Ritrovo davanti alla Cattedrale dello Zócalo, General Antonio de León; raggiungerlo dal Cazomalli prima della partenza. Durata 3–4 ore, nessun pickup in hotel indicato."
                     },
                     {
                         "icon": "🚐",
@@ -654,8 +655,8 @@ const tripData = {
                 "spent": "Transfer, guide, pasti e 2 cabañas inclusi",
                 "items": [
                     {
-                        "name": "Monte Albán · 24 dic, 2 ingressi stranieri",
-                        "cost": "420 MXN tariffa INAH 2026, trasporto escluso"
+                        "name": "Monte Albán · 29 dic ore 09:00 · 2 persone",
+                        "cost": "Tour prenotato: 50 € totali (25 € a persona), pagamento da verificare. Ingressi esclusi: 420 MXN per due indicati, da pagare separatamente."
                     },
                     {
                         "name": "Civitatis · Hierve el Agua · 25 dic · 2 persone",
@@ -679,9 +680,9 @@ const tripData = {
                     "type": "success"
                 },
                 {
-                    "name": "Monte Albán · 24 dic",
-                    "status": "Orari da confermare",
-                    "type": "warning"
+                    "name": "Monte Albán · 29 dic ore 09:00 · Lescas Tours / Booking",
+                    "status": "Prenotato per 2 · 50 € · ingressi esclusi",
+                    "type": "success"
                 },
                 {
                     "name": "Civitatis · Hierve el Agua · 25 dic ore 09:00 · 2 persone",
@@ -698,36 +699,20 @@ const tripData = {
                 {
                     "id": "2-1",
                     "dayName": "Giorno 4 (24 Dic)",
-                    "title": "Monte Albán nella Vigilia, poi Oaxaca centro",
-                    "location": "Monte Albán → Santo Domingo · mercati · centro",
-                    "shortDesc": "Mattina a Monte Albán, pomeriggio nel centro storico e Vigilia a Oaxaca.",
-                    "fullDesc": "<p><strong>Mattina · Monte Albán.</strong> Visita alla città zapoteca: Gran Plaza, terrazze monumentali e panorami sulla valle. Prevedere circa tre ore. L'orario ordinario INAH è 08:00–17:00, ma quello festivo del <strong>24 dicembre</strong> va confermato.</p><p><strong>Pomeriggio · Oaxaca centro.</strong> Templo de Santo Domingo, mercato 20 de Noviembre e passeggiata fra le vie storiche. In serata atmosfera della <em>Nochebuena</em>; eventi e calendas non sono ancora verificati. Cena della Vigilia da organizzare in base alle aperture.</p>",
+                    "title": "Arrivo a Oaxaca e Vigilia con calma",
+                    "location": "Hotel Cazomalli · Jalatlaco · Oaxaca centro",
+                    "shortDesc": "Arrivo alle 05:30, deposito zaini e giornata tranquilla in città.",
+                    "fullDesc": "<p><strong>24 dicembre · arrivo a Oaxaca alle 05:30.</strong> Deposito zaini al Cazomalli, colazione e riposo secondo disponibilità della camera.</p><p>Passeggiata a Jalatlaco e nel centro storico, Santo Domingo e mercati in base alle aperture festive. Cena della Vigilia da organizzare. Monte Albán è prenotato per il 29 dicembre.</p>",
                     "images": [
                         "https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=400&q=80"
                     ],
-                    "links": [
-                        {
-                            "text": "🏛️ Monte Albán · INAH",
-                            "url": "https://lugares.inah.gob.mx/es/node/4351"
-                        },
-                        {
-                            "text": "🏛️ Museo sito Monte Albán · INAH",
-                            "url": "https://lugares.inah.gob.mx/es/node/4308"
-                        }
-                    ],
+                    "links": [],
                     "route": [
                         {
                             "name": "Arrivo bus Oaxaca · 05:30 (terminal da verificare)",
                             "coords": [
                                 17.0694,
                                 -96.7188
-                            ]
-                        },
-                        {
-                            "name": "Monte Albán",
-                            "coords": [
-                                17.0436,
-                                -96.7665
                             ]
                         },
                         {
@@ -901,36 +886,47 @@ const tripData = {
                 {
                     "id": "6-dec29",
                     "dayName": "Giorno 9 (29 Dic)",
-                    "title": "Oaxaca con calma dopo il trekking",
-                    "location": "Oaxaca · Hierve el Agua / Mitla (opzionali)",
-                    "shortDesc": "Giornata flessibile dopo il trekking: mercati, cucina locale e riposo prima della costa.",
-                    "fullDesc": "<p><strong>29 dicembre · giornata libera a Oaxaca</strong> dopo i tre giorni di trekking nella Sierra Norte. Passeggiata a Jalatlaco e nel centro storico, mercati e riposo prima della costa. <strong>Colazione o pranzo da Itanoní</strong> per assaggiare memelas e tetelas di mais nativo (da verificare apertura e possibilità di prenotare). Eventuali visite aggiuntive solo se abbiamo energia; nessun tour prenotato per oggi.</p>",
+                    "title": "Monte Albán · tour prenotato alle 09:00",
+                    "location": "Zócalo · Lescas Tours → Monte Albán → Oaxaca",
+                    "shortDesc": "Tour guidato di 3–4 ore prenotato tramite Booking. 50 € per due; ingressi esclusi.",
+                    "fullDesc": "<p><strong>29 dicembre 2026, ore 09:00 · Monte Albán, tour guidato prenotato tramite Booking con Lescas Tours.</strong> Ritrovo in General Antonio de León, davanti alla Cattedrale dello Zócalo: cercare il logo Lescas Co Tours. Raggiungere il punto dal Cazomalli con anticipo; fare riferimento al voucher.</p><p>Durata 3–4 ore, trasporto in veicolo con aria condizionata e visita guidata. <strong>Tour: 50 € totali per due; pagamento non specificato.</strong> Ingresso escluso: 210 MXN a persona indicati nella scheda, <strong>420 MXN per due da pagare separatamente</strong>. Lingua selezionata e orario di rientro secondo conferma.</p><p>Pomeriggio libero a Oaxaca per pranzo, mercati e preparazione per la costa.</p>",
                     "images": [
-                        "assets/img/Oaxaca_Ciudad.png"
+                        "https://images.unsplash.com/photo-1518638150340-f706e86654de?auto=format&fit=crop&w=400&q=80"
                     ],
-                    "links": [],
+                    "links": [
+                        {
+                            "text": "🎟️ Booking · tour Monte Albán prenotato",
+                            "url": "https://www.booking.com/attractions/mx/prqt893evreb-monte-alban-guided-excursion.html?lang=it"
+                        },
+                        {
+                            "text": "🏛️ Monte Albán · INAH",
+                            "url": "https://lugares.inah.gob.mx/es/node/4351"
+                        },
+                        {
+                            "text": "🏛️ Museo sito Monte Albán · INAH",
+                            "url": "https://lugares.inah.gob.mx/es/node/4308"
+                        }
+                    ],
                     "route": [
                         {
-                            "name": "Oaxaca centro",
+                            "name": "Zócalo di Oaxaca · ritrovo Lescas Tours",
                             "coords": [
                                 17.0605,
-                                -96.7251
+                                -96.7253
                             ]
                         },
                         {
-                            "name": "Mitla · opzionale",
+                            "name": "Monte Albán",
                             "coords": [
-                                16.925,
-                                -96.358
-                            ]
-                        },
-                        {
-                            "name": "Hierve el Agua · opzionale",
-                            "coords": [
-                                16.8663,
-                                -96.2758
+                                17.0436,
+                                -96.7665
                             ]
                         }
+                    ],
+                    "operationalNotes": [
+                        "Prenotato il 29 dicembre alle 09:00 per due; controllare voucher e lingua della guida.",
+                        "Ritrovo da Lescas Tours allo Zócalo, non pickup in hotel.",
+                        "50 € totali tour; 420 MXN ingressi esclusi. Stato pagamento tour da verificare."
                     ]
                 }
             ],
